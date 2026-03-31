@@ -1,7 +1,7 @@
-# oss-audit-[24bcy10314]
+# oss-audit-24bcy10314
 
-**Student:** [Shivani khichi]  
-**Registration Number:** [24bcy10314]  
+**Student:** Shivani khichi
+**Registration Number:** 24bcy10314
 **Course:** Open Source Software — OSS NGMC  
 **Chosen Software:** Git  
 
